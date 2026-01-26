@@ -1,38 +1,31 @@
-# BizConsult
+## BizConsult
 
-**BizConsult** — веб-приложение для онлайн-консультаций по бизнес-стратегиям.  
-Позволяет пользователям выбирать консультанта, бронировать консультации, просматривать отзывы и получать информацию о компании.
+This project involved creating a responsive web application for an online business consulting platform, allowing users to select consultants, book consultations, and calculate service costs.
 
-## 🚀 Функционал
+The application features consultant cards with filtering, a booking system with date and time selection, a cost calculator modal, and customer reviews. The interface is fully adaptive and optimized for mobile devices.
 
-- Главная страница с описанием услуг и преимуществ.
-- Просмотр списка консультантов с фильтрацией по категориям.
-- Бронирование консультаций с выбором даты, времени, длительности и дополнительных услуг.
-- Модальное окно калькулятора стоимости консультации.
-- Раздел с отзывами клиентов.
-- Контактная информация и форма обратной связи.
-- Адаптивное меню и интерфейс для мобильных устройств.
+![Consultants](public/screenshots/consultants.png)
+![Modal](public/screenshots/modal.png)
 
-## 🛠 Технологии
+### Tech Stack:
 
-- React
-- CSS Modules
-- Vite
+* CSS
+* React
 
-## ⚡ Установка и запуск локально
+## ⚡ Installation and launch locally
 
-1. Клонируем репозиторий и переходим в папку:
+1. Clone the repository and navigate to the folder:
 ```bash
 git clone https://github.com/Gidcher/biz-consult.
 git cd biz-consult
 ```
 
-2. Устанавливаем зависимости:
+2. Install dependencies:
 ```bash
 npm install
 ```
 
-3. Запуск в режиме разработки:
+3. Run in development mode:
 ```bash
 npm run dev
 ```
